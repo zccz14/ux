@@ -58,8 +58,8 @@ importers:
         specifier: ^26.1.0
         version: 26.1.0
       linkit-react-components:
-        specifier: ^0.6.0
-        version: 0.6.0(@base-ui/react@1.8.0(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(lucide-react@1.52.0(@types/react@19.3.0)(react@19.3.0))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+        specifier: ^0.6.5
+        version: 0.6.5(@base-ui/react@1.8.0(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(lucide-react@1.52.0(@types/react@19.3.0)(react@19.3.0))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       lucide-react:
         specifier: ^1.31.0
         version: 1.52.0(@types/react@19.3.0)(react@19.3.0)
@@ -1146,8 +1146,8 @@ packages:
   layout-base@2.0.1:
     resolution: {integrity: sha512-dp3s92+uNI1hWIpPGH3jK2kxE2lMjdXdr+DH8ynZHpd6PUlH6x6cbuXnoMmiNumznqaNO31xu9e79F0uuZ0JFg==}
 
-  linkit-react-components@0.6.0:
-    resolution: {integrity: sha512-6vQNoeSc3Y7x6sh01cmPsd4lfEUlNp4gQpR0s/4Or9wV9MHuT3UCoGtrn/5acGBhKCjY9iLHgMsm7pTmU1YRmg==}
+  linkit-react-components@0.6.5:
+    resolution: {integrity: sha512-aTnY9aRuV3BLpdR7mWnbbhYClh/jyNcWRTZQDhVsBcUaAsNcErplC/+j36rNrW/y1oq7AHZCXFhLMogpXZ92xg==}
     engines: {node: '>=20.10.0'}
     peerDependencies:
       '@base-ui/react': ^1.6.0
@@ -2795,7 +2795,7 @@ snapshots:
 
   layout-base@2.0.1: {}
 
-  linkit-react-components@0.6.0(@base-ui/react@1.8.0(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(lucide-react@1.52.0(@types/react@19.3.0)(react@19.3.0))(react-dom@19.3.0(react@19.3.0))(react@19.3.0):
+  linkit-react-components@0.6.5(@base-ui/react@1.8.0(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(lucide-react@1.52.0(@types/react@19.3.0)(react@19.3.0))(react-dom@19.3.0(react@19.3.0))(react@19.3.0):
     dependencies:
       '@base-ui/react': 1.8.0(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       auth-mini-react-components: 0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
